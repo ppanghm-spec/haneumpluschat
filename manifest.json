@@ -1,6 +1,6 @@
 {
-  "name": "대화 백업",
-  "short_name": "대화 백업",
+  "name": "장한음 플챗 아카이브",
+  "short_name": "장한음 플챗 아카이브",
   "start_url": "/",
   "display": "standalone",
   "background_color": "#edc2c4",
