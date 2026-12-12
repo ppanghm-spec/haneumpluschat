@@ -51,7 +51,7 @@ button{font:inherit;color:inherit;background:none;border:0;padding:0;cursor:poin
 .group{display:flex;flex-direction:column;margin:0 0 13px}
 .group .av{width:25px;height:25px;font-size:12px;position:relative;top:5px}
 .head{display:flex;align-items:center;gap:9px;height:24px;padding-left:5px}
-.hname{color:#4a4a4a;font-weight:600;font-size:14px;display:flex;align-items:center;gap:3px}
+.hname{color:#302826;font-weight:600;font-size:14px;display:flex;align-items:center;gap:3px}
 .htime{font-size:12px;color:#5b4244;margin-left:2px}
 .msgs{margin-left:40px;display:flex;flex-direction:column;align-items:flex-start;gap:6px;margin-top:1px}
 .m{max-width:64cqw}
