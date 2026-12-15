@@ -443,7 +443,7 @@
   // ---------- 시작 ----------
   $('#nameTxt').textContent = C.NAME;
   $('#daysTxt').textContent = '함께한지 ' + daysTogether() + '일';
-  if (C.TITLE) document.title = C.TITLE;
+  if (C.TITLE) document.title = '장한음 플러스챗 아카이브';
   const probe = new Promise((res) => {
     if (!C.AVATAR_URL) return res();
     const im = new Image(); im.onload = () => { AVATAR_OK = true; res(); }; im.onerror = () => res(); im.src = C.AVATAR_URL;
